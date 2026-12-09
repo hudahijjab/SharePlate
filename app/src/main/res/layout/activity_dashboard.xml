@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/sp_cream"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SharePlate"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="@color/sp_green" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Share Food. Save Lives."
+            android:textSize="14sp"
+            android:textColor="@color/sp_muted"
+            android:layout_marginTop="4dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Welcome to SharePlate!"
+            android:textSize="23sp"
+            android:textStyle="bold"
+            android:textColor="@color/sp_text"
+            android:layout_marginTop="35dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="What would you like to do today?"
+            android:textSize="15sp"
+            android:textColor="@color/sp_muted"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="22dp" />
+
+        <!-- Dashboard Grid -->
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="2"
+            android:rowCount="2"
+            android:useDefaultMargins="true">
+
+            <!-- Donate Food -->
+            <LinearLayout
+                android:id="@+id/donateCard"
+                android:layout_width="0dp"
+                android:layout_height="145dp"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:padding="15dp"
+                android:background="@color/sp_card"
+                android:clickable="true"
+                android:focusable="true">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🍱"
+                    android:textSize="35sp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Donate Food"
+                    android:textSize="17sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/sp_green"
+                    android:layout_marginTop="12dp" />
+
+            </LinearLayout>
+
+            <!-- Find Food -->
+            <LinearLayout
+                android:id="@+id/findCard"
+                android:layout_width="0dp"
+                android:layout_height="145dp"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:padding="15dp"
+                android:background="@color/sp_card"
+                android:clickable="true"
+                android:focusable="true">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🔍"
+                    android:textSize="35sp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Find Food"
+                    android:textSize="17sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/sp_green"
+                    android:layout_marginTop="12dp" />
+
+            </LinearLayout>
+
+            <!-- My Reservations -->
+            <LinearLayout
+                android:id="@+id/reservationsCard"
+                android:layout_width="0dp"
+                android:layout_height="145dp"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:padding="15dp"
+                android:background="@color/sp_card"
+                android:clickable="true"
+                android:focusable="true">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="📋"
+                    android:textSize="35sp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="My Reservations"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/sp_green"
+                    android:layout_marginTop="12dp" />
+
+            </LinearLayout>
+
+            <!-- My Profile -->
+            <LinearLayout
+                android:id="@+id/profileCard"
+                android:layout_width="0dp"
+                android:layout_height="145dp"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:padding="15dp"
+                android:background="@color/sp_card"
+                android:clickable="true"
+                android:focusable="true">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="👤"
+                    android:textSize="35sp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="My Profile"
+                    android:textSize="17sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/sp_green"
+                    android:layout_marginTop="12dp" />
+
+            </LinearLayout>
+
+        </GridLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Together, we can reduce food waste."
+            android:textSize="14sp"
+            android:textColor="@color/sp_muted"
+            android:gravity="center"
+            android:layout_marginTop="30dp" />
+
+    </LinearLayout>
+
+</ScrollView>

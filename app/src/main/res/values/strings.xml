@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">SharePlate</string>
+    <string name="app_tagline">Share Food. Save Lives.</string>
+    <string name="welcome">Welcome to SharePlate</string>
+
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="email">Email Address</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="full_name">Full Name</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="logout">Logout</string>
+
+    <string name="donate_food">Donate Food</string>
+    <string name="find_food">Find Food</string>
+    <string name="my_reservations">My Reservations</string>
+    <string name="profile">My Profile</string>
+    <string name="register_prompt">Do not have an account? Register</string>
+    <string name="login_button">LOGIN</string>
+    <string name="welcome_back">Welcome Back!</string>
+    <string name="login_email_hint">Email Address</string>
+
+    <string name="create_account">Create Account</string>
+    <string name="register_button">CREATE ACCOUNT</string>
+    <string name="already_account">Already have an account? Login</string>
+    <string name="join_message">Join us in reducing food waste.</string>
+</resources>

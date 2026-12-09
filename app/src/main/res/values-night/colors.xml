@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="sp_green">#79C99E</color>
+    <color name="sp_green_dark">#246B4A</color>
+    <color name="sp_cream">#18251E</color>
+    <color name="sp_white">#FFFFFF</color>
+    <color name="sp_text">#F0F5F1</color>
+    <color name="sp_muted">#B0BDB4</color>
+    <color name="sp_card">#26372D</color>
+    <color name="sp_error">#FF7777</color>
+
+</resources>
